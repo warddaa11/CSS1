@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:rgb(5, 11, 33) ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main{
+    margin: 20px 150px;
+    
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(31, 37, 53) ;
+    border-radius: 10px;
+    padding: 4px;
+    height: 40px;
+    margin-bottom: 20px;
+
+}
+.div1{
+    display: flex;
+    gap: 10px;
+    color: white;
+}
+.Firstparagraph{
+    font-size: 13px;
+    font-weight: bold;
+}
+.p1{
+    color: white;
+    background-color:rgb(31, 37, 53) ;
+    border: 2px solid rgb(31, 37, 53);
+    border-radius: 10px;
+}
+.p1:hover{
+    background-color: rgb(243, 92, 85);
+    color: rgb(39, 18, 49);
+}
+.containerp1{
+    display: flex;
+    gap: 10px;
+
+}
+
+ .container2{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    margin-bottom: 20px;
+    
+}
+
+
+
+
+.card{
+    width: 280px;
+    flex: 1 1 280px;
+    max-width: 500px;
+    background-color: rgb(31, 37, 53);
+    border-radius: 15px;
+    gap: 10px;
+    color: white;
+    padding: 20px;
+    
+    
+    
+}
+.icon {
+  background: rgb(192, 216, 191);
+  padding: 10px;
+  border-radius: 10px;
+  height: 40px;
+}
+
+
+.remove{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.dv{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+.premove{
+    border: 1px solid white;
+    padding: 0px 10px;
+    border-radius: 10px;
+}
+.FirstSection{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    margin-bottom: 10px;
+    
+}
+.icon2{
+    background-color: rgb(168, 214, 229);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+
+.icon3{
+    background-color: rgb(254, 207, 209);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon4{
+    background-color: rgb(239, 193, 231);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon5{
+    background-color: rgb(209, 185, 241);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon6{
+    background-color: rgb(164, 196, 243);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon7{
+    background-color: rgb(145, 218, 243);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon8{
+    background-color: rgb(184, 184, 254);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon9{
+    background-color: rgb(152, 245, 226);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon10{
+    background-color: rgb(255, 216, 190);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon11{
+    background-color: rgb(142, 237, 243);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+.icon12{
+    background-color: rgb(187, 251, 194);
+    padding: 10px;
+    border-radius: 10px;
+    height: 40px;
+    
+}
+
+.formulaire{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    
+    
+}
+.frm{
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    
+}
+.boton{
+    cursor: pointer;
+}
+.frm:hover{
+    border: 10px solid greenyellow;
+}
+.txxt{
+    margin-left: 33px;
+}

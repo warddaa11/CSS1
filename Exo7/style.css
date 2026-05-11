@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+main{
+  background-color: white ;
+  
+  
+}
+body{
+  background-color: rgb(250, 245, 241);
+  margin: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 20px;
+    padding-top: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+}
+.navdiv{
+    display: flex;
+    flex-direction: row;
+}
+.search{
+    border: 2px solid gray;
+    border-radius: 20px;
+    background-color:rgb(240, 244, 245) ;
+    padding: 0 20px;
+    margin-right: 10px;
+    
+}
+
+.navbarverticl li{
+    list-style-type: none;
+    margin:20px;
+    
+}
+
+.paragraph{
+  font-size: 30px;
+  color: rgb(146, 215, 211);
+  margin: 20px 0px;
+  
+}
+.firstsection{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 220px;
+    padding-top: 20px;
+    
+}
+.image{
+    width: 300px;
+}
+
+/* --------Section2---------- */
+.secondsection{
+    border: 2px solid rgb(240, 244, 245); 
+    width: 80%;
+    margin-left: 60px;
+    border-radius: 10px;
+    padding: 10px;
+    
+  
+    
+}
+.transdiv, .transdiv1{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 10px;
+    /* margin: 30px 0; */
+    
+    
+}
+
+a{
+    color: rgb(249, 208, 141);
+}
+/* ------------card1--------------- */
+.card{
+  border-top: 1px solid rgb(240, 244, 245);
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 10px;
+}
+.cardleft{
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.secondsection{
+    width: 80%;
+    margin-top:20px;
+    margin-left: 200px;
+    border-radius: 10px;
+    padding: 10px;
+    
+}
+.link{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-top: 1px solid rgb(240, 244, 245);
+  
+
+}
+
+.sec3{
+  background-color: white;
+ 
+}
+.checkbox{
+    background-color: rgb(240, 244, 245);
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+}
+.crdright{
+    display: flex;
+    gap: 10px;
+    text-align: right;
+}
+.paragraphgris{
+    color: gray;
+    
+}
+p{
+    color: gray;
+}
+
+.rayan{
+    padding: 8px;
+    color: black;
+
+}
+.num{
+    background-color:rgb(247, 246, 252) ;
+    border-radius: 30px;
+   padding: 0px 5px;
+}
+

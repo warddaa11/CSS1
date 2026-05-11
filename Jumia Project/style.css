@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("./Image/téléchargement.png");
+}
+
+.TheSection {
+  
+  /* margin: 10px auto; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  padding: 20px;
+  
+}
+.TheHeader {
+  display: flex;
+  /* justify-content: space-evenly; */
+  justify-content: space-around;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+}
+.hdr {
+  display: flex;
+}
+.DivImage {
+  padding: 10px;
+}
+.DivPanier {
+  display: flex;
+  gap: 4px;
+  padding: 10px;
+}
+.DivAide {
+  display: flex;
+  gap: 4px;
+  padding: 10px;
+}
+.DivConnecter {
+  display: flex;
+  gap: 4px;
+  padding: 10px;
+}
+.boton {
+  background-color: rgb(248, 141, 33);
+  color: white;
+  border: hidden;
+  padding: 10px;
+  border-radius: 10px;
+}
+input {
+  border: hidden;
+  
+}
+.DivInput {
+  border: 1px solid grey;
+  border-radius: 10px;
+  padding-top: 10px;
+  
+  
+}
+.inp {
+  width: 400px;
+}
+.DivIn {
+  display: flex;
+  gap: 6px;
+ 
+}
+.BoxLeft {
+  background: white;
+  /* padding: ; */
+  display: flex;
+  gap: 20px;
+  border-radius: 10px;
+  /* background-color: white; */
+  padding: 10px;
+  color: rgb(67, 66, 66);
+  width: 910px;
+  height: 410px;
+}
+.divicon {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+  /* padding-right: 150px; */
+}
+.divicon:hover {
+  color: orange;
+}
+.TheSection {
+  display: flex;
+  gap: 20px;
+}
+.IconRight {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.container {
+  /* display: none; */
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  
+  
+}
+.icn {
+  font-size: 30px;
+}
+.Image2 {
+  border-radius: 10px;
+  /* margin-top: 20px; */
+  /* height: 200px; */
+}
+.title {
+  border-bottom: 1px solid grey;
+  margin-bottom: 15px;
+  margin-top: 15px;
+  padding-bottom: 4px;
+  /* width: 20px; */
+}
+.Colon1Left {
+  border-right: 1px solid grey;
+  /* padding-right: 6px; */
+}
+
+.par {
+  margin-bottom: 2px;
+}
+.paragraph1{
+    width: 200px;
+}
+.icc:hover{
+color: orange;
+}
+.BoxRight{
+  height: fit-content;
+  /* max-height: 250px; */
+  
+  /* padding: 150px 0px; */
+}

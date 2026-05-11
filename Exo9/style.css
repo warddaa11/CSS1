@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-image: url("https://picsum.photos/1600/900");
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+  background-attachment: fixed;
+}
+
+.FirstSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  /* background-image:url("https://fastly.picsum.photos/id/135/1600/900.jpg?hmac=Rq8uGMMsj73ZtGJQHc1VVOkBgXFoIfVUm7NRN96TDSg"); */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9)),
+    url("https://picsum.photos/1600/900");
+}
+.div1 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.Paragraph {
+  background-image: linear-gradient(to top, #f77062 0%, #fe5196 100%);
+  padding: 10px;
+  margin-top: 15px;
+}
+
+.SecondSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 200px;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0px,
+      transparent 10px,
+      rgba(255, 255, 255, 0.15) 10px,
+      rgba(255, 255, 255, 0.15) 20px
+    ),
+    linear-gradient(135deg, rgb(235, 117, 56), rgb(191, 26, 130));
+}
+
+.div2 {
+  border-radius: 10px;
+  background-color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.ThirdSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  /* background: repeating-linear-gradient(to bottom,white 0px,white 28px,#cce0ff 29px,white 30px);   */
+  /* background: repeating-linear-gradient(to left,right,white 0px,white 28px,#cce0ff 29px,white 30px);  */
+  background:
+    linear-gradient(rgb(210, 207, 207) 2px, transparent 1px),
+    linear-gradient(90deg, rgb(202, 199, 199) 1px, transparent 1px);
+  background-color: white;
+  background-size: 50px 50px;
+}
+.div3 {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+.FourthSection {
+  height: 200px;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px); /* ta2thir zojaji */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Fifthsection {
+  background-color: rgb(37, 70, 125);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+.titre {
+  color: white;
+}
+.div4 {
+  padding: 20px;
+  text-align: center;
+}
+
+.Paragraph1 {
+  background-color: white;
+  padding: 10px;
+  margin-top: 15px;
+  width: 80px;
+  margin-left: auto;
+  margin-right: auto;
+}
